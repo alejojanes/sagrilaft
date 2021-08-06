@@ -1,22 +1,26 @@
 package com.data.sagrilaft.task;
 
 import com.data.sagrilaft.service.IndividualService;
+import javax.annotation.PostConstruct;
+import lombok.extern.slf4j.Slf4j;
 import org.springframework.beans.factory.annotation.Autowired;
-import org.springframework.scheduling.annotation.Scheduled;
 import org.springframework.stereotype.Component;
 
-
+@Slf4j
 @Component
 public class Config {
 
   @Autowired
   IndividualService individualService;
 
-  @Scheduled(fixedRate = 30000)
+  @PostConstruct
   void startProcess(){
-    System.out.println("Inicio ejecucion");
+    log.info("Inicio borrado de datos");
+    individualService.deleteIndividuals();
+    log.info("Fin borrado de datos");
+    log.info("Inicio insercion nuevos datos");
     individualService.saveIndividuals();
-    System.out.println("Fin ejecucion");
+    log.info("Fin insercion nuevos datos");
   }
 
 }
