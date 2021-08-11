@@ -1,4 +1,4 @@
-package com.data.sagrilaft.mappers;
+package com.data.sagrilaft.mappers.individuals;
 
 import java.io.Serializable;
 import javax.xml.bind.annotation.XmlAccessType;
@@ -10,9 +10,9 @@ import lombok.NoArgsConstructor;
 
 @NoArgsConstructor
 @AllArgsConstructor
-@XmlRootElement(name = "NATIONALITY")
+@XmlRootElement(name = "DESIGNATION")
 @XmlAccessorType(XmlAccessType.FIELD)
-public class Nationality implements Serializable {
+public class Designation implements Serializable {
 
   @XmlElement(name = "VALUE")
   private String value="";

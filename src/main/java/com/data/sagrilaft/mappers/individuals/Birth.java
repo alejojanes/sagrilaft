@@ -1,4 +1,4 @@
-package com.data.sagrilaft.mappers;
+package com.data.sagrilaft.mappers.individuals;
 
 import java.io.Serializable;
 import javax.xml.bind.annotation.XmlAccessType;
@@ -12,21 +12,21 @@ import lombok.NoArgsConstructor;
 @Getter
 @NoArgsConstructor
 @AllArgsConstructor
-@XmlRootElement(name = "INDIVIDUAL_DOCUMENT")
+@XmlRootElement(name = "INDIVIDUAL_DATE_OF_BIRTH")
 @XmlAccessorType(XmlAccessType.FIELD)
-public class Document implements Serializable {
+public class Birth implements Serializable {
 
-  @XmlElement(name = "TYPE_OF_DOCUMENT")
-  private String documentType="";
+  @XmlElement(name = "DATE")
+  private String birthDate="";
 
-  @XmlElement(name = "NUMBER")
-  private String number="";
+  @XmlElement(name = "TYPE_OF_DATE")
+  private String typeDate="";
 
   @Override
   public String toString() {
-    return "Document{" +
-        "documentType='" + documentType + '\'' +
-        ", number='" + number + '\'' +
+    return "Birth{" +
+        "birthDate='" + birthDate + '\'' +
+        ", typeDate='" + typeDate + '\'' +
         '}';
   }
 }

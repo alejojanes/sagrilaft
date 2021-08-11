@@ -1,4 +1,4 @@
-package com.data.sagrilaft.mappers;
+package com.data.sagrilaft.mappers.individuals;
 
 import java.io.Serializable;
 import java.util.Date;

@@ -1,4 +1,4 @@
-package com.data.sagrilaft.mappers;
+package com.data.sagrilaft.mappers.entities;
 
 import java.util.List;
 import javax.xml.bind.annotation.XmlAccessType;
@@ -6,15 +6,13 @@ import javax.xml.bind.annotation.XmlAccessorType;
 import javax.xml.bind.annotation.XmlElement;
 import javax.xml.bind.annotation.XmlRootElement;
 
-@XmlRootElement(name = "INDIVIDUALS")
+@XmlRootElement(name = "ENTITIES")
 @XmlAccessorType(XmlAccessType.FIELD)
-public class Individuals {
+public class Entities {
 
-  @XmlElement(name = "INDIVIDUAL")
-  private List<Individual> individuals = null;
+  @XmlElement(name = "ENTITY")
+  private List<EntityPrev> entityPrevs = null;
 
-  public List<Individual> getIndividuals(){
-    return individuals;
-  }
+  public List<EntityPrev> getEntitys(){return entityPrevs;}
 
 }
