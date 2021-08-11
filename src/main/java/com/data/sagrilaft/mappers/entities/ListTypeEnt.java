@@ -1,4 +1,4 @@
-package com.data.sagrilaft.mappers;
+package com.data.sagrilaft.mappers.entities;
 
 import java.io.Serializable;
 import javax.xml.bind.annotation.XmlAccessType;
@@ -12,7 +12,7 @@ import lombok.NoArgsConstructor;
 @AllArgsConstructor
 @XmlRootElement(name = "LIST_TYPE")
 @XmlAccessorType(XmlAccessType.FIELD)
-public class ListType implements Serializable {
+public class ListTypeEnt implements Serializable {
 
   @XmlElement(name = "VALUE")
   private String value="";
@@ -22,3 +22,4 @@ public class ListType implements Serializable {
     return value;
   }
 }
+

@@ -1,6 +1,6 @@
 package com.data.sagrilaft.domain;
 
-import com.data.sagrilaft.mappers.ListType;
+import com.data.sagrilaft.mappers.individuals.ListType;
 import java.io.Serializable;
 import java.util.Date;
 import javax.persistence.Column;

@@ -1,9 +1,9 @@
 package com.data.sagrilaft.service.impl;
 
-import com.data.sagrilaft.mappers.Consolidated;
-import com.data.sagrilaft.mappers.Individual;
+import com.data.sagrilaft.mappers.individuals.Consolidated;
+import com.data.sagrilaft.mappers.individuals.Individual;
 import com.data.sagrilaft.domain.IndividualPersist;
-import com.data.sagrilaft.mappers.Individuals;
+import com.data.sagrilaft.mappers.individuals.Individuals;
 import com.data.sagrilaft.repository.IndividualRepository;
 import com.data.sagrilaft.service.IndividualService;
 import java.net.MalformedURLException;
@@ -60,8 +60,6 @@ public class IndividualServiceImpl implements IndividualService {
 
   private void getListIndividuals(List<IndividualPersist> persistList, Individuals inds) {
     for (Individual ind : inds.getIndividuals()) {
-
-
       IndividualPersist ip = IndividualPersist.builder()
           .dataId(ind.getDataId())
           .versionnum(ind.getVersionNum())
