@@ -1,6 +1,5 @@
 package com.data.sagrilaft.domain;
 
-import com.data.sagrilaft.mappers.individuals.ListType;
 import java.io.Serializable;
 import java.util.Date;
 import javax.persistence.Column;
@@ -31,7 +30,7 @@ public class IndividualPersist implements Serializable {
   private String comments;
   private String designation;
   private String nationality;
-  private ListType listtype;
+  private String listtype;
   private String lastdateupdate;
   private String alias;
   private String indaddress;

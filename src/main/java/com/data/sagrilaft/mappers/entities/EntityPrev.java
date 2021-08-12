@@ -1,5 +1,6 @@
 package com.data.sagrilaft.mappers.entities;
 
+import java.io.Serializable;
 import java.util.Date;
 import javax.xml.bind.annotation.XmlAccessType;
 import javax.xml.bind.annotation.XmlAccessorType;
@@ -15,9 +16,9 @@ import lombok.NoArgsConstructor;
 @Getter
 @NoArgsConstructor
 @AllArgsConstructor
-@XmlRootElement(name = "Entity")
+@XmlRootElement(name = "ENTITY")
 @XmlAccessorType(XmlAccessType.FIELD)
-public class EntityPrev {
+public class EntityPrev implements Serializable {
 
   @XmlElement(name = "DATAID")
   private String dataId;
