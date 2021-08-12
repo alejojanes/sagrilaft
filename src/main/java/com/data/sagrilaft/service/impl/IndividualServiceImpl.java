@@ -72,7 +72,7 @@ public class IndividualServiceImpl implements IndividualService {
           .comments(ind.getComments())
           .designation(ind.getDesignation()==null ? "" : ind.getDesignation().toString())
           .nationality(ind.getNationality()==null ? "" : ind.getNationality().toString())
-          .listtype(ind.getListType())
+          .listtype(ind.getListType().toString())
           .lastdateupdate(ind.getLastDateUpdate())
           .alias(ind.getAlias())
           .indaddress(ind.getIndAddress())
