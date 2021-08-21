@@ -6,6 +6,8 @@ import com.data.sagrilaft.domain.IndividualPersist;
 import com.data.sagrilaft.mappers.individuals.Individuals;
 import com.data.sagrilaft.repository.IndividualRepository;
 import com.data.sagrilaft.service.IndividualService;
+import java.io.IOException;
+import java.net.HttpURLConnection;
 import java.net.MalformedURLException;
 import java.net.URL;
 import java.util.ArrayList;
@@ -56,6 +58,14 @@ public class IndividualServiceImpl implements IndividualService {
     }catch (Exception ex){
       ex.printStackTrace();
     }
+  }
+
+  @Override
+  public Integer validateUrl() throws IOException {
+    URL route = new URL(url);
+    HttpURLConnection huc = (HttpURLConnection) route.openConnection();
+
+    return huc.getResponseCode();
   }
 
   private void getListIndividuals(List<IndividualPersist> persistList, Individuals inds) {
