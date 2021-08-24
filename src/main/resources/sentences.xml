@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE properties SYSTEM "http://java.sun.com/dtd/properties.dtd">
+<properties>
+  <comment>Mapping SQL sentences</comment>
+
+  <entry key="deleteIndividual.sql">
+    <![CDATA[
+       TRUNCATE TABLE DATA_SAGRILAFT
+        ]]>
+  </entry>
+
+  <entry key="deleteEntities.sql">
+    <![CDATA[
+       TRUNCATE TABLE ENTITY_SAGRILAFT
+        ]]>
+  </entry>
+
+</properties>

@@ -2,7 +2,6 @@ package com.data.sagrilaft.task;
 
 import com.data.sagrilaft.service.EntityService;
 import com.data.sagrilaft.service.IndividualService;
-import com.sun.deploy.net.HttpResponse;
 import java.io.IOException;
 import java.net.HttpURLConnection;
 import javax.annotation.PostConstruct;
