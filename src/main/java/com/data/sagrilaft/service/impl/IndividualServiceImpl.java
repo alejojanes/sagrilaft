@@ -5,6 +5,7 @@ import com.data.sagrilaft.mappers.individuals.Individual;
 import com.data.sagrilaft.domain.IndividualPersist;
 import com.data.sagrilaft.mappers.individuals.Individuals;
 import com.data.sagrilaft.repository.IndividualRepository;
+import com.data.sagrilaft.repository.impl.IndividualRepositoryCustomImpl;
 import com.data.sagrilaft.service.IndividualService;
 import java.io.IOException;
 import java.net.HttpURLConnection;
@@ -48,7 +49,7 @@ public class IndividualServiceImpl implements IndividualService {
 
   @Override
   public void deleteIndividuals() {
-    individualRepository.deleteAll();
+    individualRepository.deleteIndividualData();
   }
 
   @Override

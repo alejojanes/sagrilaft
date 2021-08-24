@@ -30,7 +30,7 @@ public class EntityServiceImpl implements EntityService {
   @Override
   @Transactional
   public void deleteEntity() {
-    entityRepository.deleteAll();
+    entityRepository.deleteEntityData();
   }
 
   @Override
