@@ -15,7 +15,7 @@ import lombok.NoArgsConstructor;
 @Entity
 @NoArgsConstructor
 @AllArgsConstructor
-@Table(name = "data_sagrilaft")
+@Table(name = "onu_individuals")
 public class IndividualPersist implements Serializable {
 
   @Id
