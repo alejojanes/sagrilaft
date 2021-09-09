@@ -5,13 +5,13 @@
 
   <entry key="deleteIndividual.sql">
     <![CDATA[
-       TRUNCATE TABLE DATA_SAGRILAFT
+       TRUNCATE TABLE ONU_INDIVIDUALS
         ]]>
   </entry>
 
   <entry key="deleteEntities.sql">
     <![CDATA[
-       TRUNCATE TABLE ENTITY_SAGRILAFT
+       TRUNCATE TABLE ONU_ENTITIES
         ]]>
   </entry>
 
