@@ -19,6 +19,7 @@ import javax.xml.bind.Unmarshaller;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
 
 @Service
 public class IndividualServiceImpl implements IndividualService {
@@ -48,6 +49,7 @@ public class IndividualServiceImpl implements IndividualService {
   }
 
   @Override
+  @Transactional
   public void deleteIndividuals() {
     individualRepository.deleteIndividualData();
   }
